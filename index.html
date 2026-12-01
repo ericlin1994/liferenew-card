@@ -67,7 +67,7 @@
   .logo{font-size:16px;font-weight:800;letter-spacing:.2em;color:#343D2D}
   .logo small{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;color:#7A5E28;margin-top:4px}
   .portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;object-fit:cover;
-        border:3px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.22);background:#E8E3D6;display:block}
+        border:6px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.22);background:#E8E3D6;display:block}
   .portrait-ph{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;
         display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.2em;
         border:2px dashed rgba(52,61,45,.28);color:rgba(52,61,45,.55);background:rgba(255,255,255,.55)}
@@ -480,7 +480,7 @@
     <div class="logo">NATURALLY PLUS<small>環貫綠佳利</small></div>
 
     <!-- TODO: 形象照存成 photo.jpg 放同一資料夾；沒有檔案時顯示佔位圈 -->
-    <img class="portrait" src="photo.jpg" alt="游輝岳 × 高瑜均 Daniel × Nasia" fetchpriority="high" decoding="async" width="134" height="134"
+    <img class="portrait" src="photo_avatar-96296785.jpg" alt="游輝岳 × 高瑜均 Daniel × Nasia" fetchpriority="high" decoding="async" width="134" height="134"
          onerror="this.outerHTML='<div class=&quot;portrait-ph&quot;>形象照</div>'">
 
     <h1 class="name">游輝岳 × 高瑜均 <span>Daniel × Nasia</span></h1>
@@ -823,7 +823,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b359';
+const BUILD = 'b360';
 const PAGE_VER = '2026-12-01-1200' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
