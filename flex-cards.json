@@ -21,7 +21,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "你的健康，不該只靠猜。",
+              "text": "用科技解讀健康，讓預防走在疾病之前",
               "size": "xxs",
               "weight": "regular",
               "color": "#C9C7B9",
@@ -232,7 +232,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card1-d42490f6.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card1-be85ca58.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -471,7 +471,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card2-9c4b9f99.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card2-f74cc901.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1188,7 +1188,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card5-0c762fb9.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card5-5cb37ee6.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
