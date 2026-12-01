@@ -20,17 +20,17 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問（非侵入健康快篩）">
 <meta property="og:description" content="非侵入健康快篩 40 秒完成、13 項身體特性＋10 項器官評分，依數據提供個人化營養方案。環貫綠佳利 Naturally Plus 健康顧問｜游輝岳 × 高瑜均｜全台到府檢測｜0917-216-627">
-<meta property="og:image" content="https://liferenew.cardtaiwan.com/og-cdb66586.jpg">
+<meta property="og:image" content="https://liferenew.cardtaiwan.com/og-2d0855fa.jpg">
 <meta property="og:url" content="https://liferenew.cardtaiwan.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0A2C52">
+<meta name="theme-color" content="#343D2D">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
 
 <style>
   :root{
-    --navy:#0A2C52; --navy-2:#051730; --navy-3:#17518F;
-    --brown:#3A6B1F; --gold:#6BAE3F; --gold-2:#A9D48B;
-    --ink:#0A2C52; --paper:#F5F6F1; --muted:#446084; --brown-text:#3A6B1F; --red:#B4462F;
+    --navy:#343D2D; --navy-2:#20261B; --navy-3:#4A5540;
+    --brown:#7A5E28; --gold:#C1A675; --gold-2:#D9C9A6;
+    --ink:#343D2D; --paper:#EDE8DA; --muted:#5C5A4A; --brown-text:#7A5E28; --red:#B4462F;
     --radius:20px;
     /* TODO C: 官網 / LINE / IG / FB 連結集中在頁面最下方 JS 的 LINKS 物件，改那裡就好 */
   }
@@ -55,56 +55,58 @@
   /* 主視覺底：真照片（客戶官網實拍，模糊壓暗）＋ 品牌深藍漸層疊在上面，
      漸層的 alpha 是為了讓白字與 logo 讀得出來 —— 換背景圖時這個 alpha 要重新調。 */
   .hero{position:relative;
-        background-image:linear-gradient(180deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.38) 52%,rgba(255,255,255,.70) 100%),
-                         url("hero-bg-f2072b17.jpg");
+        background-image:linear-gradient(180deg,rgba(32,38,27,.93) 0%,rgba(52,61,45,.90) 52%,rgba(32,38,27,.95) 100%),
+                         url("hero-bg-5c6e812c.jpg");
         background-size:cover,cover;
         background-position:center top,72% 32%;
         background-repeat:no-repeat,no-repeat;
-        background-color:#EAF1F9;
-        color:#0A2C52;border-radius:0 0 28px 28px;padding:22px 20px 20px;text-align:center;overflow:hidden}
+        background-color:#EDE8DA;
+        color:#343D2D;border-radius:0 0 28px 28px;padding:22px 20px 20px;text-align:center;overflow:hidden}
   .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
-        background:radial-gradient(120% 85% at 82% -12%,rgba(107,174,63,.12),transparent 62%)}
-  .logo{font-size:16px;font-weight:800;letter-spacing:.2em;color:#0A2C52}
-  .logo small{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;color:#3A6B1F;margin-top:4px}
+        background:radial-gradient(120% 85% at 82% -12%,rgba(193,166,117,.12),transparent 62%)}
+  .logo{font-size:16px;font-weight:800;letter-spacing:.2em;color:#343D2D}
+  .logo small{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;color:#7A5E28;margin-top:4px}
   .portrait{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;object-fit:cover;
-        border:3px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.22);background:#E6EDF6;display:block}
+        border:3px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.22);background:#E8E3D6;display:block}
   .portrait-ph{width:clamp(150px,44vw,184px);height:clamp(150px,44vw,184px);margin:16px auto 12px;border-radius:50%;
         display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.2em;
-        border:2px dashed rgba(10,44,82,.28);color:rgba(10,44,82,.55);background:rgba(255,255,255,.55)}
+        border:2px dashed rgba(52,61,45,.28);color:rgba(52,61,45,.55);background:rgba(255,255,255,.55)}
   .name{font-size:30px;font-weight:800;letter-spacing:.06em;margin:0 0 4px}
   .name span{font-size:19px;font-weight:600;letter-spacing:.06em}
-  .role{font-size:14px;color:#17518F;margin:0;letter-spacing:.04em}
-  .svcline{margin:6px auto 0;max-width:340px;font-size:12px;line-height:1.5;color:#3A6B1F;letter-spacing:normal}
-  .btn.primary{background:linear-gradient(180deg,#17518F,#17518F);color:#fff;font-weight:800;
+  /* 英文名（brand.owner_en）自成一行：行內排列在 430px 會從「Nasia ×｜Daniel」中間斷開 */
+  .name span{display:block;margin-top:2px;white-space:nowrap}
+  .role{font-size:14px;color:#4A5540;margin:0;letter-spacing:.04em}
+  .svcline{margin:6px auto 0;max-width:340px;font-size:12px;line-height:1.5;color:#7A5E28;letter-spacing:normal}
+  .btn.primary{background:linear-gradient(180deg,#4A5540,#4A5540);color:#fff;font-weight:800;
        border-color:rgba(255,255,255,.34);
-       box-shadow:0 4px 0 rgba(5,23,48,.65), 0 8px 16px rgba(0,0,0,.24),
+       box-shadow:0 4px 0 rgba(32,38,27,.65), 0 8px 16px rgba(0,0,0,.24),
                   inset 0 1px 0 rgba(255,255,255,.34)}
-  .slogan{margin:12px auto 0;max-width:340px;font-size:16px;line-height:1.7;font-weight:600;color:#0A2C52}
-  .slogan i{display:block;font-style:normal;font-size:14px;color:#3A6B1F;letter-spacing:.2em}
+  .slogan{margin:12px auto 0;max-width:340px;font-size:16px;line-height:1.7;font-weight:600;color:#343D2D}
+  .slogan i{display:block;font-style:normal;font-size:14px;color:#7A5E28;letter-spacing:.2em}
   .slogan .big{font-size:21px;display:block}
 
   .tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:16px 0 0}
   .tag{font-size:12px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.78);
-       border:1px solid rgba(10,44,82,.16);color:#0A2C52;letter-spacing:.04em}
+       border:1px solid rgba(52,61,45,.16);color:#343D2D;letter-spacing:.04em}
   .trust{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0 0}
-  .trust span{font-size:12px;font-weight:700;color:#17518F;background:rgba(255,255,255,.78);border:1px solid rgba(10,44,82,.16);border-radius:100px;padding:4px 11px;white-space:nowrap}
+  .trust span{font-size:12px;font-weight:700;color:#4A5540;background:rgba(255,255,255,.78);border:1px solid rgba(52,61,45,.16);border-radius:100px;padding:4px 11px;white-space:nowrap}
   .slogan .big.q{font-size:16px;line-height:1.75;font-weight:700}
-.about{margin:0 16px 12px;font-size:14px;line-height:1.85;color:#16406E;background:#fff;border:1px solid rgba(10,44,82,.10);border-radius:14px;padding:14px 16px}
+.about{margin:0 16px 12px;font-size:14px;line-height:1.85;color:#343D2D;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;padding:14px 16px}
 .media{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 16px 18px}
-.mcard{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(10,44,82,.10);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit}
+.mcard{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit}
 .mcard img{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
 .mcard .mb{padding:10px 12px 12px}
 .mcard .mt{display:inline-block;font-size:12px;font-weight:800;color:var(--brown);letter-spacing:.04em;margin-bottom:4px}
-.mcard p{margin:0;font-size:12px;line-height:1.6;color:#16406E}
+.mcard p{margin:0;font-size:12px;line-height:1.6;color:#343D2D}
 .mcard:not(.mimg){justify-content:center}
 .creds{list-style:none;padding:0;margin:0}
-  .creds li{display:flex;gap:10px;font-size:14px;color:#16406E;padding:5px 0;border-bottom:1px dashed rgba(10,44,82,.10)}
+  .creds li{display:flex;gap:10px;font-size:14px;color:#343D2D;padding:5px 0;border-bottom:1px dashed rgba(52,61,45,.10)}
   .creds li{gap:8px}
   .creds li b{color:var(--brown);flex:0 0 72px;white-space:nowrap;font-size:12px;letter-spacing:.04em;line-height:1.9;font-weight:800}
   /* ⚠️ 這裡原本是 white-space:nowrap → 公司全名＋職稱一長就頂出卡片右緣（實測「受眾 25 萬+」被切掉）。
      職稱類文字本來就該換行，不要用 nowrap。 */
   .creds li span{flex:1 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
-  .gear{margin:10px 0 0;font-size:12px;color:#446084;line-height:1.7}
+  .gear{margin:10px 0 0;font-size:12px;color:#5C5A4A;line-height:1.7}
 
   .actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-top:20px}
   /* 按鈕文字一律不換行（寬度不足時由上面的 auto 欄位解決，不是靠換行） */
@@ -113,16 +115,16 @@
   .actions .btn{white-space:nowrap;font-size:clamp(10px,2.9vw,12px)}
   .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
        padding:12px 5px;border-radius:14px;text-decoration:none;font-size:12px;font-weight:700;
-       color:#fff;background:linear-gradient(180deg,#17518F,#17518F);
+       color:#fff;background:linear-gradient(180deg,#4A5540,#4A5540);
        border:1px solid rgba(255,255,255,.52);letter-spacing:.04em;
        /* 立體：硬邊厚度 + 內上緣高光 + 柔散陰影 */
-       box-shadow:0 4px 0 rgba(5,23,48,.55), 0 8px 16px rgba(0,0,0,.22),
+       box-shadow:0 4px 0 rgba(32,38,27,.55), 0 8px 16px rgba(0,0,0,.22),
                   inset 0 1px 0 rgba(255,255,255,.20);
        transform:translateY(0);
        transition:transform .07s ease, box-shadow .07s ease, filter .12s ease}
   .btn:active,.btn.is-pressed{
        transform:translateY(4px);
-       box-shadow:0 1px 0 rgba(5,23,48,.5), 0 3px 8px rgba(0,0,0,.18),
+       box-shadow:0 1px 0 rgba(32,38,27,.5), 0 3px 8px rgba(0,0,0,.18),
                   inset 0 1px 0 rgba(255,255,255,.14);
        filter:brightness(1.08)}
   .btn .ic{font-size:19px;line-height:1}   /* emoji 圖示（例：📱）要跟 19px 的圖片圖示同高 */
@@ -130,8 +132,8 @@
   .btn .ic svg{width:20px;height:20px;display:block}
   /* Google Maps 是水滴形，視覺重量比方形 logo 輕，單獨放大補償 */
   .btn .ic svg.gm{width:auto;height:22px}
-  .btn.line{background:linear-gradient(180deg,#17518F,#17518F)}
-  .btn.tel{background:linear-gradient(180deg,#17518F,#17518F)}
+  .btn.line{background:linear-gradient(180deg,#4A5540,#4A5540)}
+  .btn.tel{background:linear-gradient(180deg,#4A5540,#4A5540)}
 
   /* ── 區塊標題 ── */
   .sec-title{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.06em;margin:26px 20px 10px}
@@ -143,32 +145,32 @@
   /* 左右箭頭（JS 在 bindRail 建立）：疊在輪播列兩側、垂直置中（rail 上 4px／下 16px padding 故偏移 -6px） */
   .rail-wrap{position:relative}
   .rail-arrow{position:absolute;top:0;z-index:2;width:40px;height:40px;padding:0 0 3px;
-    border:1px solid rgba(58,107,31,.55);border-radius:50%;background:rgba(245,246,241,.82);color:var(--navy);
+    border:1px solid rgba(122,94,40,.55);border-radius:50%;background:rgba(237,232,218,.82);color:var(--navy);
     font-size:26px;line-height:1;font-family:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;
     -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 8px rgba(0,0,0,.18);
     -webkit-tap-highlight-color:transparent;transition:opacity .2s,background .2s,top .25s ease}
   .rail-arrow.prev{left:2px}
   .rail-arrow.next{right:2px}
-  .rail-arrow:hover:not(:disabled){background:rgba(245,246,241,.96);color:var(--brown)}
+  .rail-arrow:hover:not(:disabled){background:rgba(237,232,218,.96);color:var(--brown)}
   .rail-arrow:focus-visible{outline:2px solid var(--brown);outline-offset:2px}
-  .rail-arrow:disabled{opacity:.38;border-color:rgba(58,107,31,.4);cursor:default;box-shadow:none}
+  .rail-arrow:disabled{opacity:.38;border-color:rgba(122,94,40,.4);cursor:default;box-shadow:none}
   .rail-arrow[hidden]{display:none}
   .card{flex:0 0 86%;scroll-snap-align:center;background:#fff;border-radius:var(--radius);
-        padding:18px 16px;box-shadow:0 6px 22px rgba(0,0,0,.10);border:1px solid rgba(10,44,82,.06)}
+        padding:18px 16px;box-shadow:0 6px 22px rgba(0,0,0,.10);border:1px solid rgba(52,61,45,.06)}
   .card h3{margin:0 0 4px;font-size:19px;color:var(--navy);letter-spacing:.06em;line-height:1.5}
   .card h3 em{font-style:normal;color:var(--brown)}
   .card .sub{margin:0 0 14px;font-size:14px;color:var(--muted)}
-  .card p{margin:0 0 10px;font-size:14px;line-height:1.75;color:#16406E}
+  .card p{margin:0 0 10px;font-size:14px;line-height:1.75;color:#343D2D}
 
   .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}
-  .grid6 div{background:#F0F5F0;border:1px solid rgba(10,44,82,.08);border-radius:12px;
+  .grid6 div{background:#EDE8DA;border:1px solid rgba(52,61,45,.08);border-radius:12px;
              padding:10px 4px;text-align:center;font-size:12px;font-weight:700;color:var(--navy)}
   .grid6 div span{display:block;font-size:16px;margin-bottom:3px}
 
-  .box{background:#F6F8F4;border:1px dashed rgba(10,44,82,.18);border-radius:14px;padding:14px;margin-top:12px}
+  .box{background:#EDE8DA;border:1px dashed rgba(52,61,45,.18);border-radius:14px;padding:14px;margin-top:12px}
   .box .bt{font-size:12px;font-weight:800;color:var(--brown-text);letter-spacing:.06em;margin-bottom:8px;text-align:center}
   .box ul{margin:0;padding:0;list-style:none}
-  .box li{position:relative;padding-left:22px;font-size:14px;color:#16406E;margin-bottom:8px}
+  .box li{position:relative;padding-left:22px;font-size:14px;color:#343D2D;margin-bottom:8px}
   .box li:last-child{margin-bottom:0}
   .box li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brown);font-weight:800}
   .box.warn li::before{content:"✕";color:var(--red)}
@@ -176,13 +178,13 @@
         font-size:14px;text-align:center;font-weight:700;letter-spacing:normal}
 
   /* 三大服務 */
-  .svc{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed rgba(10,44,82,.12)}
+  .svc{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed rgba(52,61,45,.12)}
   .svc:last-child{border-bottom:0;padding-bottom:12px}
-  .svc .ico{flex:0 0 40px;height:40px;border-radius:12px;background:#F0F5F0;display:flex;
+  .svc .ico{flex:0 0 40px;height:40px;border-radius:12px;background:#EDE8DA;display:flex;
             align-items:center;justify-content:center;font-size:19px}
   .svc h4{margin:0 0 2px;font-size:16px;color:var(--navy)}
   .svc .tagsm{font-size:12px;color:var(--brown-text);font-weight:700;letter-spacing:.04em;margin-bottom:4px}
-  .svc p{margin:0;font-size:14px;color:#214C79;line-height:1.7}
+  .svc p{margin:0;font-size:14px;color:#4A5540;line-height:1.7}
 
   /* 數據 */
   .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px}
@@ -191,28 +193,28 @@
   .stats b{display:block;font-size:23px;color:var(--gold-2);letter-spacing:.04em;line-height:1.3}
   /* 標籤一律單行：字級隨視窗微縮（2.9vw），窄機（360px）也塞得下
      「身體特性與器官評分」這種 9 字標籤，不會被拆成兩行 */
-  .stats span{font-size:clamp(10.5px,2.9vw,12px);color:#CEE2C7;letter-spacing:.04em;white-space:nowrap}
+  .stats span{font-size:clamp(10.5px,2.9vw,12px);color:#D9DFD0;letter-spacing:.04em;white-space:nowrap}
   .steps{list-style:none;margin:0;padding:0;counter-reset:s}
-  .steps li{position:relative;padding:9px 0 9px 46px;border-bottom:1px dashed rgba(10,44,82,.10);font-size:14px;color:#16406E}
+  .steps li{position:relative;padding:9px 0 9px 46px;border-bottom:1px dashed rgba(52,61,45,.10);font-size:14px;color:#343D2D}
   .steps li:last-child{border-bottom:0}
   .steps li::before{counter-increment:s;content:"0" counter(s);position:absolute;left:0;top:9px;
-        font-size:12px;font-weight:800;color:#fff;background:#17518F;border-radius:8px;padding:3px 7px}
+        font-size:12px;font-weight:800;color:#fff;background:#4A5540;border-radius:8px;padding:3px 7px}
   .steps b{color:var(--navy)}
 
   /* 2x2 工藝 */
   .craft{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-  .craft figure{margin:0;background:#F6F8F4;border-radius:14px;overflow:hidden;border:1px solid rgba(10,44,82,.07)}
-  .craft .ph{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#EDF2F8,#EDF2F8 8px,#F5F6F1 8px,#F5F6F1 16px);
-             display:flex;align-items:center;justify-content:center;font-size:12px;color:#869EBE;letter-spacing:.2em}
+  .craft figure{margin:0;background:#EDE8DA;border-radius:14px;overflow:hidden;border:1px solid rgba(52,61,45,.07)}
+  .craft .ph{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#EDE8DA,#EDE8DA 8px,#EDE8DA 8px,#EDE8DA 16px);
+             display:flex;align-items:center;justify-content:center;font-size:12px;color:#9A9686;letter-spacing:.2em}
   .craft img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .craft figcaption{padding:9px 9px 11px}
   .craft h4{margin:0 0 3px;font-size:14px;color:var(--navy)}
-  .craft p{margin:0;font-size:12px;color:#546988;line-height:1.65}
+  .craft p{margin:0;font-size:12px;color:#5C5A4A;line-height:1.65}
 
   /* 作品牆 */
   /* 3 欄 × 4 列＝12 格：第一張 2×2 佔 4 格 + 其餘 8 張各 1 格 */
   .wall{display:grid;grid-template-columns:repeat(3,1fr);margin:6px 20px 0;padding:0;gap:4px;background:none;box-shadow:none}
-  .wall figure{margin:0;border-radius:8px;overflow:hidden;background:#F6F8F4;border:1px solid rgba(10,44,82,.07);
+  .wall figure{margin:0;border-radius:8px;overflow:hidden;background:#EDE8DA;border:1px solid rgba(52,61,45,.07);
                transition:transform .12s ease-out}
   .wall figure.is-pressed{transform:scale(.96)}
   .wall figure:first-child{grid-column:span 2;grid-row:span 2;position:relative}
@@ -222,21 +224,21 @@
   /* 現場紀錄：依案場分組的小標題（每組各自一個相簿） */
   .wall-head{display:flex;align-items:baseline;gap:8px;margin:20px 20px 10px;font-size:12px}
   .wall-head b{font-size:14px;font-weight:800;color:var(--navy)}
-  .wall-head span{color:#446084;font-size:12px}
+  .wall-head span{color:#5C5A4A;font-size:12px}
   .wall-head em{margin-left:auto;font-style:normal;color:var(--muted);font-size:12px;letter-spacing:.04em}
   .wall img,.craft img{cursor:zoom-in}
-  .wall .ph{aspect-ratio:1/1;background:repeating-linear-gradient(45deg,#EDF2F8,#EDF2F8 8px,#F5F6F1 8px,#F5F6F1 16px);
-            display:flex;align-items:center;justify-content:center;font-size:12px;color:#869EBE;letter-spacing:.2em}
+  .wall .ph{aspect-ratio:1/1;background:repeating-linear-gradient(45deg,#EDE8DA,#EDE8DA 8px,#EDE8DA 8px,#EDE8DA 16px);
+            display:flex;align-items:center;justify-content:center;font-size:12px;color:#9A9686;letter-spacing:.2em}
 
   /* Google 評論 */
-  .rev{display:flex;gap:11px;padding:12px 0;border-bottom:1px dashed rgba(10,44,82,.12)}
+  .rev{display:flex;gap:11px;padding:12px 0;border-bottom:1px dashed rgba(52,61,45,.12)}
   .rev:last-of-type{border-bottom:0}
-  .rev .pic{flex:0 0 74px;width:74px;height:74px;border-radius:10px;overflow:hidden;background:#EDF2F8}
+  .rev .pic{flex:0 0 74px;width:74px;height:74px;border-radius:10px;overflow:hidden;background:#EDE8DA}
   .rev .pic img{width:100%;height:100%;object-fit:cover;display:block}
-  .rev .pic.ph{display:flex;align-items:center;justify-content:center;font-size:12px;color:#869EBE;text-align:center;padding:4px}
+  .rev .pic.ph{display:flex;align-items:center;justify-content:center;font-size:12px;color:#9A9686;text-align:center;padding:4px}
   .rev .who{font-size:12px;font-weight:800;color:var(--navy)}
   .rev .stars{color:#E8A33D;font-size:12px;letter-spacing:.04em}
-  .rev .txt{font-size:12px;color:#214C79;line-height:1.65;margin:3px 0 0}
+  .rev .txt{font-size:12px;color:#4A5540;line-height:1.65;margin:3px 0 0}
 
   .count{text-align:center;font-size:12px;color:var(--muted);margin:-4px 0 0;letter-spacing:.04em}
   .count b{color:var(--navy)}
@@ -244,7 +246,7 @@
   .count.is-dots{font-size:0;display:flex;justify-content:center;gap:0;margin:-10px 0 -2px}
   /* 視覺 6×6，靠 padding + background-clip 把可點區域放大到約 14×34 */
   .count.is-dots i{box-sizing:content-box;width:6px;height:6px;padding:14px 4px;border-radius:3px;
-        background:rgba(10,44,82,.2);background-clip:content-box;cursor:pointer;
+        background:rgba(52,61,45,.2);background-clip:content-box;cursor:pointer;
         -webkit-tap-highlight-color:transparent;transition:width .2s,background-color .2s}
   .count.is-dots i.on{width:18px;background-color:var(--brown)}
   /* 滑動提示（同 jerry）：sticky 黏在頂部分享列下方，只在 .rail-sec 範圍內；
@@ -279,24 +281,24 @@
 
   /* 作品／工藝圖放大 */
   #lightbox{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;
-        padding:16px;background:rgba(5,23,48,.92);cursor:zoom-out;-webkit-tap-highlight-color:transparent}
+        padding:16px;background:rgba(32,38,27,.92);cursor:zoom-out;-webkit-tap-highlight-color:transparent}
   #lightbox[hidden]{display:none}
   #lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
   /* 放大檢視的左右切換（作品牆／施工項目圖共用同一組控制項） */
   /* ⚠️ 不要用 backdrop-filter：它會取樣「底下那張圖」來模糊，切換照片時行動版瀏覽器
      常常不重繪，按鈕上就會殘留上一張照片的顏色。改用純半透明底，效果一樣、不會殘影。 */
   #lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;padding:0;border:0;
-        border-radius:50%;background:rgba(5,23,48,.46);color:#fff;font-size:26px;line-height:1;cursor:pointer;
+        border-radius:50%;background:rgba(32,38,27,.46);color:#fff;font-size:26px;line-height:1;cursor:pointer;
         display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;
         box-shadow:0 2px 10px rgba(0,0,0,.28)}
-  #lightbox .lb-nav:hover{background:rgba(5,23,48,.68)}
+  #lightbox .lb-nav:hover{background:rgba(32,38,27,.68)}
   #lightbox .lb-nav[hidden]{display:none}
   #lightbox .lb-prev{left:10px}
   #lightbox .lb-next{right:10px}
   #lightbox .lb-close{position:absolute;top:12px;right:12px;width:42px;height:42px;padding:0;border:0;border-radius:50%;
-        background:rgba(5,23,48,.46);color:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.28);
+        background:rgba(32,38,27,.46);color:#fff;font-size:16px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.28);
         display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
-  #lightbox .lb-close:hover{background:rgba(5,23,48,.68)}
+  #lightbox .lb-close:hover{background:rgba(32,38,27,.68)}
   #lightbox .lb-count{position:absolute;top:22px;left:50%;transform:translateX(-50%);color:#fff;font-size:12px;
         letter-spacing:.04em;font-variant-numeric:tabular-nums;opacity:.8;pointer-events:none}
   #lightbox .lb-count[hidden]{display:none}
@@ -304,10 +306,10 @@
 
   /* 門市資訊 */
   .info{margin:6px 20px 0;background:#fff;border-radius:var(--radius);padding:16px;
-        box-shadow:0 6px 22px rgba(0,0,0,.08);border:1px solid rgba(10,44,82,.06)}
+        box-shadow:0 6px 22px rgba(0,0,0,.08);border:1px solid rgba(52,61,45,.06)}
   /* 卡片裡的聯絡資訊：不再自成一張白卡（避免卡片包卡片），改用內距＋分隔線 */
   .info.flat{margin:14px 0 0;padding:0 12px;border:0;box-shadow:none;background:none;border-radius:0}
-  .info .row{display:flex;gap:10px;padding:12px 0;border-bottom:1px dashed rgba(10,44,82,.10);font-size:14px}
+  .info .row{display:flex;gap:10px;padding:12px 0;border-bottom:1px dashed rgba(52,61,45,.10);font-size:14px}
   .info .row:last-child{border-bottom:0}
   .info .k{flex:0 0 68px;color:var(--muted);font-size:12px;padding-top:3px;letter-spacing:.04em}
   .info a{display:inline-block;padding:6px 0;color:var(--navy);text-decoration:underline;
@@ -319,9 +321,9 @@
 
   /* 置頂分享列：滑到哪裡都按得到 */
   .topbar{position:sticky;top:0;z-index:30;padding:8px 16px 6px;
-          background:linear-gradient(180deg,var(--paper) 70%,rgba(247,241,232,.85) 100%)}
+          background:linear-gradient(180deg,var(--paper) 70%,rgba(237,232,218,.85) 100%)}
   /* 次要樣式：白底＋細外框＋深藍字，主角讓給底部 .dock 的 LINE／電話 */
-  .topbar button{width:100%;padding:7px 10px;border:1px solid rgba(10,44,82,.28);border-radius:12px;
+  .topbar button{width:100%;padding:7px 10px;border:1px solid rgba(52,61,45,.28);border-radius:12px;
           background:#fff;color:var(--navy);
           font-size:12px;font-weight:700;font-family:inherit;letter-spacing:.04em;
           box-shadow:0 1px 2px rgba(0,0,0,.08);
@@ -340,15 +342,15 @@
   }
   .btn:focus-visible,.topbar button:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
   @keyframes pulse{0%,100%{filter:brightness(1)}
-                   50%{filter:brightness(1.14) drop-shadow(0 0 7px rgba(58,107,31,.55))}}
+                   50%{filter:brightness(1.14) drop-shadow(0 0 7px rgba(122,94,40,.55))}}
   /* 底部常駐列：sticky（in-flow，不用 fixed）。放在 #pageContent 最後，捲動時黏在視窗底部，
      捲到頁尾時回到自然位置，不會蓋住下方 tip／footer */
   .dock{position:sticky;bottom:0;z-index:30;margin-top:18px;
         display:grid;grid-template-columns:1.4fr 1fr;gap:10px;
         padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-        background:linear-gradient(180deg,rgba(245,246,241,.82) 0%,rgba(245,246,241,.97) 40%);
+        background:linear-gradient(180deg,rgba(237,232,218,.82) 0%,rgba(237,232,218,.97) 40%);
         backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-        border-top:1px solid rgba(10,44,82,.10)}
+        border-top:1px solid rgba(52,61,45,.10)}
   .dock .btn{flex-direction:row;gap:8px;min-height:48px;padding:12px 8px;font-size:14px;font-weight:800}
   /* 底部常駐列：靜止 1.5 秒後自動收起（不再蓋住下方內容），一捲動／拖曳就滑出來。
      捲到頁尾時維持顯示（那時它已在自然位置，不會蓋到東西）。
@@ -360,18 +362,18 @@
   .share{margin:18px 20px 0}
   .share button{width:100%;padding:16px;border:0;border-radius:14px;background:var(--navy);color:#fff;
         font-size:14px;font-weight:800;font-family:inherit;letter-spacing:.04em;
-        box-shadow:0 5px 0 #051A34, 0 10px 18px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.22);
+        box-shadow:0 5px 0 #1A1F16, 0 10px 18px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.22);
         transform:translateY(0);
         transition:transform .07s ease, box-shadow .07s ease, filter .12s ease}
   .share button:active,.share button.is-pressed{
         transform:translateY(4px);filter:brightness(1.08);
-        box-shadow:0 1px 0 #051A34, 0 4px 10px rgba(0,0,0,.20), inset 0 1px 0 rgba(255,255,255,.16)}
+        box-shadow:0 1px 0 #1A1F16, 0 4px 10px rgba(0,0,0,.20), inset 0 1px 0 rgba(255,255,255,.16)}
   .tip{font-size:12px;color:var(--muted);text-align:center;margin:10px 20px 0;line-height:1.75}
-  #diag{display:none;margin:14px 20px 0;padding:12px 14px;border-radius:12px;background:#04142A;
+  #diag{display:none;margin:14px 20px 0;padding:12px 14px;border-radius:12px;background:#1A1F16;
         color:#8FE3B0;font:12px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
   #diag.show{display:block}
   #diag .bad{color:#FF9B8A}
-  footer{text-align:center;font-size:14px;color:#446084;margin:24px 20px 0;line-height:1.9}
+  footer{text-align:center;font-size:14px;color:#5C5A4A;margin:24px 20px 0;line-height:1.9}
   /* ═══ 分享模式：整頁只留一顆大按鈕（點卡片分享鈕進來時） ═══ */
   /* 按鈕固定在畫面最下方：用 flex + sticky，不依賴 position:fixed
      （LINE 內建瀏覽器對 fixed 的處理不一致；flex 的 min-height:100dvh
@@ -382,13 +384,13 @@
   html.share-mode #shareScreen{display:flex}
   #shareScreen .ss-logo{font-weight:900;color:var(--navy);letter-spacing:.2em;font-size:19px;margin:40px 0 6px}
   #shareScreen .ss-logo small{display:block;font-size:12px;letter-spacing:.2em;color:var(--brown-text);margin-top:7px;font-weight:700}
-  #shareScreen .ss-tip{color:#214C79;font-size:14px;line-height:1.95;margin:26px 0 14px}
+  #shareScreen .ss-tip{color:#4A5540;font-size:14px;line-height:1.95;margin:26px 0 14px}
   /* 主按鈕：立體（漸層 + 硬邊厚度 + 內高光）、正下方置中、按下會沉下去 */
   #shareScreen button{display:block;width:100%;max-width:460px;margin:0 auto;
           padding:22px 18px;border:0;border-radius:16px;
-          background:linear-gradient(180deg,#254C7A 0%,var(--navy) 52%,#071F3E 100%);
+          background:linear-gradient(180deg,#4A5540 0%,var(--navy) 52%,#20261B 100%);
           color:#fff;font-size:19px;font-weight:800;font-family:inherit;letter-spacing:.04em;
-          box-shadow:0 6px 0 #051A34, 0 14px 24px rgba(0,0,0,.34),
+          box-shadow:0 6px 0 #1A1F16, 0 14px 24px rgba(0,0,0,.34),
                      inset 0 1px 0 rgba(255,255,255,.24);
           transform:translateY(0);
           transition:transform .07s ease, box-shadow .07s ease, filter .12s ease;
@@ -397,41 +399,41 @@
   #shareScreen button:active,
   #shareScreen button.is-pressed{
           transform:translateY(5px);
-          box-shadow:0 1px 0 #051A34, 0 5px 12px rgba(0,0,0,.26),
+          box-shadow:0 1px 0 #1A1F16, 0 5px 12px rgba(0,0,0,.26),
                      inset 0 1px 0 rgba(255,255,255,.18);
           filter:brightness(1.07)}
   /* 處理中（選擇器已開啟）：維持按下的樣子並變暗 */
   #shareScreen button.is-busy{
           transform:translateY(4px);cursor:default;filter:brightness(.93);
-          box-shadow:0 2px 0 #051A34, 0 8px 16px rgba(0,0,0,.3),
+          box-shadow:0 2px 0 #1A1F16, 0 8px 16px rgba(0,0,0,.3),
                      inset 0 1px 0 rgba(255,255,255,.16)}
   /* 底部 CTA 條：靠 flex 推到底部（margin-top:auto），內容變長時 sticky 也會黏著 */
   #shareScreen .ss-bar{
           position:sticky;bottom:0;margin-top:auto;z-index:50;width:auto;
           margin-left:-22px;margin-right:-22px;
           padding:14px 22px calc(16px + env(safe-area-inset-bottom));
-          background:linear-gradient(180deg,rgba(245,246,241,.70) 0%,rgba(245,246,241,.97) 45%);
+          background:linear-gradient(180deg,rgba(237,232,218,.70) 0%,rgba(237,232,218,.97) 45%);
           backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-          border-top:1px solid rgba(10,44,82,.10)}
+          border-top:1px solid rgba(52,61,45,.10)}
   #shareScreen .ss-bar button{margin:0 auto}
   /* 「用 LINE 開啟並分享」連結：外觀與 #shareScreen button 一致（它是 <a>，不是 button） */
   #shareScreen .ss-openline{display:block;box-sizing:border-box;width:100%;max-width:460px;margin:0 auto 14px;
           padding:22px 18px;border:0;border-radius:16px;text-align:center;text-decoration:none;
-          background:linear-gradient(180deg,#254C7A 0%,var(--navy) 52%,#071F3E 100%);
+          background:linear-gradient(180deg,#4A5540 0%,var(--navy) 52%,#20261B 100%);
           color:#fff;font-size:19px;font-weight:800;font-family:inherit;letter-spacing:.04em;
-          box-shadow:0 6px 0 #051A34, 0 14px 24px rgba(0,0,0,.34),
+          box-shadow:0 6px 0 #1A1F16, 0 14px 24px rgba(0,0,0,.34),
                      inset 0 1px 0 rgba(255,255,255,.24);
           transform:translateY(0);
           transition:transform .07s ease, box-shadow .07s ease, filter .12s ease;
           -webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}
   #shareScreen .ss-openline:active{
           transform:translateY(5px);
-          box-shadow:0 1px 0 #051A34, 0 5px 12px rgba(0,0,0,.26),
+          box-shadow:0 1px 0 #1A1F16, 0 5px 12px rgba(0,0,0,.26),
                      inset 0 1px 0 rgba(255,255,255,.18);
           filter:brightness(1.07)}
-  #ssDiag{display:none;margin:26px 0 0;padding:12px 14px;border-radius:12px;background:#04142A;color:#D4E4CD;
+  #ssDiag{display:none;margin:26px 0 0;padding:12px 14px;border-radius:12px;background:#1A1F16;color:#D9DFD0;
           font-size:12px;line-height:1.7;text-align:left;white-space:pre-wrap;font-family:Menlo,Consolas,monospace}
-  #shareScreen .ss-loading{display:none;color:#214C79;font-size:14px;font-weight:700;
+  #shareScreen .ss-loading{display:none;color:#4A5540;font-size:14px;font-weight:700;
     letter-spacing:normal;text-align:center;margin:auto 0;padding:60px 0}
   html.share-wait #shareScreen .ss-loading{display:block}
   html.share-wait #shareScreen .ss-logo,
@@ -449,7 +451,7 @@
 </script>
 <!--SEO_BEGIN-->
 <link rel="canonical" href="https://liferenew.cardtaiwan.com/">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","url":"https://liferenew.cardtaiwan.com/","inLanguage":"zh-Hant","mainEntity":{"@id":"https://liferenew.cardtaiwan.com/#person"}},{"@type":"Person","@id":"https://liferenew.cardtaiwan.com/#person","name":"游輝岳 × 高瑜均","jobTitle":"環貫綠佳利 Naturally Plus　健康顧問・跨境市場加盟計畫講師","url":"https://liferenew.cardtaiwan.com/","image":"https://liferenew.cardtaiwan.com/og-cdb66586.jpg","telephone":"0917-216-627","address":{"@type":"PostalAddress","streetAddress":"台北市中正區忠孝西路一段66號46樓（新光摩天大樓）","addressCountry":"TW"},"worksFor":{"@type":"Organization","name":"環貫綠佳利","legalName":"環貫綠佳利股份有限公司","url":"https://liff.line.me/2011946176-XIyDw2L1"},"sameAs":["https://www.instagram.com/daniel.exia/","https://www.facebook.com/NaturallyPlusTW/","https://line.me/R/ti/p/@913atsqa","https://liff.line.me/2011946176-XIyDw2L1"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","url":"https://liferenew.cardtaiwan.com/","inLanguage":"zh-Hant","mainEntity":{"@id":"https://liferenew.cardtaiwan.com/#person"}},{"@type":"Person","@id":"https://liferenew.cardtaiwan.com/#person","name":"游輝岳 × 高瑜均","alternateName":"Daniel × Nasia","jobTitle":"環貫綠佳利 Naturally Plus　健康顧問・跨境市場加盟計畫講師","url":"https://liferenew.cardtaiwan.com/","image":"https://liferenew.cardtaiwan.com/og-2d0855fa.jpg","telephone":"0917-216-627","address":{"@type":"PostalAddress","streetAddress":"台北市中正區忠孝西路一段66號46樓（新光摩天大樓）","addressCountry":"TW"},"worksFor":{"@type":"Organization","name":"環貫綠佳利","legalName":"環貫綠佳利股份有限公司","url":"https://liff.line.me/2011946176-XIyDw2L1"},"sameAs":["https://www.instagram.com/daniel.exia/","https://www.facebook.com/NaturallyPlusTW/","https://line.me/R/ti/p/@913atsqa","https://liff.line.me/2011946176-XIyDw2L1"]}]}</script>
 <!--SEO_END-->
 </head>
 <body>
@@ -478,10 +480,10 @@
     <div class="logo">NATURALLY PLUS<small>環貫綠佳利</small></div>
 
     <!-- TODO: 形象照存成 photo.jpg 放同一資料夾；沒有檔案時顯示佔位圈 -->
-    <img class="portrait" src="photo.jpg" alt="游輝岳 × 高瑜均" fetchpriority="high" decoding="async" width="134" height="134"
+    <img class="portrait" src="photo.jpg" alt="游輝岳 × 高瑜均 Daniel × Nasia" fetchpriority="high" decoding="async" width="134" height="134"
          onerror="this.outerHTML='<div class=&quot;portrait-ph&quot;>形象照</div>'">
 
-    <h1 class="name">游輝岳 × 高瑜均</h1>
+    <h1 class="name">游輝岳 × 高瑜均 <span>Daniel × Nasia</span></h1>
     <p class="role">環貫綠佳利 Naturally Plus　健康顧問・跨境市場加盟計畫講師</p>
     <p class="svcline">非侵入健康快篩・個人化營養方案・到府檢測・健康講座</p>
 
@@ -492,9 +494,9 @@
     </div>
 
     <nav class="actions" style="grid-template-columns:repeat(3,1fr)">
-      <a class="btn" href="tel:+886917216627"><span class="ic"><img src="img/icon-tel-w2.png" alt=""></span>打電話</a>
-      <a class="btn line" href="https://line.me/R/ti/p/@913atsqa"><span class="ic"><img src="img/icon-line-w1.png" alt=""></span>加 LINE</a>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E7%92%B0%E8%B2%AB%E7%B6%A0%E4%BD%B3%E5%88%A9%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"><span class="ic"><img src="img/icon-map-w1.png" alt=""></span>導航到總公司</a>
+      <a class="btn" href="tel:+886917216627"><span class="ic"><img src="img/icon-tel-d1.png" alt=""></span>打電話</a>
+      <a class="btn line" href="https://line.me/R/ti/p/@913atsqa"><span class="ic"><img src="img/icon-line-d1.png" alt=""></span>加 LINE</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E7%92%B0%E8%B2%AB%E7%B6%A0%E4%BD%B3%E5%88%A9%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"><span class="ic"><img src="img/icon-map-d1.png" alt=""></span>導航到總公司</a>
     </nav>
     <div class="trust"><span>環貫綠佳利 Naturally Plus 健康顧問</span><span>Life Renew 心煥營養團隊</span><span>非侵入健康快篩服務</span><span>全台 6 個服務中心</span><span>夫妻共同服務</span></div>
   </header>
@@ -559,7 +561,7 @@
     <article class="card">
       <h3>為什麼選擇 <em>我們</em>？</h3>
       <div class="stats">
-        <div><b>13＋10 項</b><span>身體特性與器官評分</span></div><div><b>40 秒</b><span>完成非侵入檢測</span></div><div><b>全台</b><span>到府／定點檢測服務</span></div>
+        <div><b>23＋年</b><span>家族傳承三代</span></div><div><b>15萬+</b><span>客戶數</span></div><div><b>135+</b><span>商品流通國家</span></div>
       </div>
       <p class="sub" style="margin-bottom:8px">從預約到陪伴，五步說清楚</p>
       <ol class="steps">
@@ -573,23 +575,23 @@
     <!-- ═══════════ 聯絡 ═══════════ -->
     <article class="card">
       <h3>聯絡<em>我們</em></h3>
-      <div class="box" style="text-align:center;background:#F2F7F2;border-style:solid">
+      <div class="box" style="text-align:center;background:#D9DFD0;border-style:solid">
         <p style="margin:0 0 6px;font-weight:800;color:var(--navy);font-size:14px">想先了解自己的身體數據？加 LINE 預約檢測</p>
         <p style="margin:0;font-weight:800;color:var(--brown);font-size:14px">打電話或傳訊息都可以，輝岳與瑜均一起陪你聊</p>
-        <p style="margin:8px 0 0;font-size:14px;color:#4E5A53">告訴我們你的狀況與目標，先了解，再一起決定。</p>
+        <p style="margin:8px 0 0;font-size:14px;color:#5C5A4A">告訴我們你的狀況與目標，先了解，再一起決定。</p>
       </div>
 
       <div class="info flat">
         <div class="row"><div class="k">電話</div><div><a href="tel:+886917216627">0917-216-627</a></div></div>
         <div class="row"><div class="k">Email</div><div><a href="mailto:u3uboo@gmail.com">u3uboo@gmail.com</a></div></div>
-        <div class="row"><div class="k">地址</div><div><a data-link="map" href="#">台北市中正區忠孝西路一段66號46樓（新光摩天大樓）</a><br><span class="note">環貫綠佳利 台北總公司</span><br><span class="note"><b>宜蘭服務中心</b>　宜蘭縣宜蘭市農權路三段17號1樓</span><br><span class="note"><b>中壢服務中心</b>　桃園市中壢區中央東路88號17樓</span></div></div>
+        <div class="row"><div class="k">地址</div><div><a data-link="map" href="#">台北市中正區忠孝西路一段66號46樓（新光摩天大樓）</a><br><span class="note">環貫綠佳利 台北總公司・捷運台北車站 Z4 出口</span><br><span class="note"><b>宜蘭服務中心</b>　宜蘭縣宜蘭市農權路三段17號1樓</span><br><span class="note"><b>中壢服務中心</b>　桃園市中壢區中央東路88號17樓</span></div></div>
         <div class="row"><div class="k">營業時間</div><div class="val">預約制｜LINE 隨時聯繫</div></div>
       </div>
 
       <nav class="actions" style="grid-template-columns:repeat(3,1fr);margin-top:16px">
-        <a class="btn" href="tel:+886917216627"><span class="ic"><img src="img/icon-tel-w2.png" alt=""></span>打電話</a>
-        <a class="btn line" href="https://line.me/R/ti/p/@913atsqa"><span class="ic"><img src="img/icon-line-w1.png" alt=""></span>加 LINE</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E7%92%B0%E8%B2%AB%E7%B6%A0%E4%BD%B3%E5%88%A9%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"><span class="ic"><img src="img/icon-map-w1.png" alt=""></span>導航到總公司</a>
+        <a class="btn" href="tel:+886917216627"><span class="ic"><img src="img/icon-tel-d1.png" alt=""></span>打電話</a>
+        <a class="btn line" href="https://line.me/R/ti/p/@913atsqa"><span class="ic"><img src="img/icon-line-d1.png" alt=""></span>加 LINE</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E7%92%B0%E8%B2%AB%E7%B6%A0%E4%BD%B3%E5%88%A9%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"><span class="ic"><img src="img/icon-map-d1.png" alt=""></span>導航到總公司</a>
       </nav>
     </article>
 
@@ -598,42 +600,42 @@
   <div class="count" id="count"><b>1</b> / 4　左右滑動看更多</div>
 
   <style>
-  #case .cs-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5F706A}
+  #case .cs-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5C5A4A}
   #case .cs-grid{display:grid;gap:12px;margin:0 16px 10px}
-  #case figure{margin:0;background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;overflow:hidden}
+  #case figure{margin:0;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;overflow:hidden}
   #case img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
   #case figcaption{padding:10px 13px 12px;font-size:12px;line-height:1.6}
   #case figcaption b{display:block;color:var(--navy);font-weight:800;letter-spacing:normal}
-  #case figcaption span{color:#5F706A}
+  #case figcaption span{color:#5C5A4A}
   </style>
   <section id="case">
   <div class="sec-title">EVENT｜<em>活動與服務實錄</em></div>
   <p class="cs-sub">團隊活動、健康講座與檢測服務的紀錄</p>
-  <div class="cs-grid" data-album="case"><figure><img src="img/case1.jpg" alt="團隊活動｜會員交流與健康分享" loading="lazy" decoding="async"><figcaption><b>團隊活動｜會員交流與健康分享</b><span>Life Renew 心煥營養團隊活動紀錄</span></figcaption></figure><figure><img src="img/case2.jpg" alt="團體活動｜一起學習、一起健康" loading="lazy" decoding="async"><figcaption><b>團體活動｜一起學習、一起健康</b><span>團隊戶外活動紀錄</span></figcaption></figure></div>
+  <div class="cs-grid" data-album="case"><figure><img src="img/case1-v2.jpg" alt="檢測紀錄分享｜Daniel 本人" loading="lazy" decoding="async"><figcaption><b>檢測紀錄分享｜Daniel 本人</b><span>2023/04–05 三次檢測的健康年齡數值（個人紀錄，因人而異）</span></figcaption></figure><figure><img src="img/case2-v2.jpg" alt="檢測紀錄分享｜李小姐（美髮師）" loading="lazy" decoding="async"><figcaption><b>檢測紀錄分享｜李小姐（美髮師）</b><span>2023/05–07 三次檢測的健康年齡數值（個人紀錄，因人而異）</span></figcaption></figure><figure><img src="img/case3-v2.jpg" alt="檢測紀錄分享｜賴先生（系統櫃業）" loading="lazy" decoding="async"><figcaption><b>檢測紀錄分享｜賴先生（系統櫃業）</b><span>2023/10–11 三次檢測的健康年齡數值（個人紀錄，因人而異）</span></figcaption></figure></div>
   </section>
 
   <style>
-  #ach .ax-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5F706A}
+  #ach .ax-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5C5A4A}
   #ach .ax-num{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 16px 10px}
   #ach .ax-num>div{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:14px;padding:13px 12px}
   #ach .ax-num b{display:block;font-size:21px;color:var(--gold-2);letter-spacing:.04em;line-height:1.3}
   #ach .ax-num span{font-size:12px;opacity:.86}
-  #ach .ax-time{margin:0 16px 10px;background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;padding:10px 14px 8px}
-  #ach .ax-row{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:9px 0;border-top:1px solid rgba(31,58,52,.08)}
+  #ach .ax-time{margin:0 16px 10px;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;padding:10px 14px 8px}
+  #ach .ax-row{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:9px 0;border-top:1px solid rgba(52,61,45,.08)}
   #ach .ax-row:first-child{border-top:0;padding-top:4px}
-  #ach .ax-row b{color:#7A5C26;font-weight:800;white-space:nowrap;font-size:12px}
-  #ach .ax-row span{font-size:12px;line-height:1.65;color:#5F706A}
+  #ach .ax-row b{color:#7A5E28;font-weight:800;white-space:nowrap;font-size:12px}
+  #ach .ax-row span{font-size:12px;line-height:1.65;color:#5C5A4A}
   /* 實績 9 張活動照：單欄會太長，改兩欄（窄螢幕仍單欄） */
   #ach .ax-ph{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 16px 10px}
   @media (max-width:380px){#ach .ax-ph{grid-template-columns:1fr}}
-  #ach .ax-ph figure{margin:0;background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;overflow:hidden}
+  #ach .ax-ph figure{margin:0;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;overflow:hidden}
   #ach .ax-ph img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
-  #ach .ax-ph figcaption{padding:8px 13px 10px;font-size:12px;color:#5F706A}
+  #ach .ax-ph figcaption{padding:8px 13px 10px;font-size:12px;color:#5C5A4A}
   </style>
   <section id="ach">
   <div class="sec-title">ACHIEVEMENT｜<em>實績</em></div>
   <p class="ax-sub">夫妻兩人在環貫綠佳利的活動與服務紀錄（照片取自公開社群）</p>
-  <div class="ax-num"><div><b>13＋10 項</b><span>身體特性與器官評分</span></div><div><b>40 秒</b><span>完成非侵入檢測</span></div><div><b>全台</b><span>到府／定點檢測</span></div><div><b>夫妻</b><span>共同服務</span></div></div>
+  <div class="ax-num"><div><b>23＋年</b><span>家族傳承三代</span></div><div><b>15萬+</b><span>客戶數</span></div><div><b>135+</b><span>商品流通國家</span></div><div><b>夫妻</b><span>共同服務</span></div></div>
   <div class="ax-time"><div class="ax-row"><b>位階</b><span>達成雙 CFC（環貫綠佳利位階）</span></div><div class="ax-row"><b>國際</b><span>首次登上日本國際舞台（2026）</span></div><div class="ax-row"><b>服務</b><span>投入非侵入健康快篩與個人化營養建議服務</span></div><div class="ax-row"><b>團隊</b><span>加入 Life Renew 心煥營養團隊，串聯全台服務中心</span></div><div class="ax-row"><b>公開</b><span>以社群分享健康知識與檢測服務（合計逾 1 萬名追蹤者）</span></div><div class="ax-row"><b>社群</b><span>創辦《多巴胺補給中心》夥伴社群，滿百人慶功宴</span></div></div>
   <div class="ax-ph" data-album="ach"><figure><img src="img/ach1.jpg" alt="夫妻與家人｜登記結婚的這一天" loading="lazy" decoding="async"><figcaption>夫妻與家人｜登記結婚的這一天</figcaption></figure><figure><img src="img/ach3.jpg" alt="品牌活動｜Naturally Plus 台灣場" loading="lazy" decoding="async"><figcaption>品牌活動｜Naturally Plus 台灣場</figcaption></figure><figure><img src="img/ach4.jpg" alt="日常｜持續練習，也持續學習" loading="lazy" decoding="async"><figcaption>日常｜持續練習，也持續學習</figcaption></figure><figure><img src="img/ach5.jpg" alt="生活紀錄" loading="lazy" decoding="async"><figcaption>生活紀錄</figcaption></figure><figure><img src="img/ach6.jpg" alt="一起運動的日常" loading="lazy" decoding="async"><figcaption>一起運動的日常</figcaption></figure><figure><img src="img/ach7.jpg" alt="生活紀錄" loading="lazy" decoding="async"><figcaption>生活紀錄</figcaption></figure><figure><img src="img/ach8.jpg" alt="日常練習" loading="lazy" decoding="async"><figcaption>日常練習</figcaption></figure><figure><img src="img/ach9.jpg" alt="一起成長的夥伴" loading="lazy" decoding="async"><figcaption>一起成長的夥伴</figcaption></figure><figure><img src="img/ig-DcFbB-ooPqr.jpg" alt="夥伴聚會｜書櫃咖啡座的大合照" loading="lazy" decoding="async"><figcaption>夥伴聚會｜書櫃咖啡座的大合照</figcaption></figure><figure><img src="img/ig-DcGK_PLoMvI.jpg" alt="夥伴聚會｜圍桌一起比 YA" loading="lazy" decoding="async"><figcaption>夥伴聚會｜圍桌一起比 YA</figcaption></figure><figure><img src="img/ig-DcVMV1EhdAj.jpg" alt="多巴胺補給中心｜嬋柔體驗課" loading="lazy" decoding="async"><figcaption>多巴胺補給中心｜嬋柔體驗課</figcaption></figure><figure><img src="img/ig-DcnZX_5m2Uz.jpg" alt="多巴胺補給中心｜射箭初體驗合照" loading="lazy" decoding="async"><figcaption>多巴胺補給中心｜射箭初體驗合照</figcaption></figure></div>
   </section>
@@ -641,20 +643,20 @@
   <style>
   #service{scroll-margin-top:56px}
   #service .sv-grid{display:grid;gap:10px;margin:0 16px 10px}
-  #service .sv-card{background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;padding:14px 14px 14px}
+  #service .sv-card{background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;padding:14px 14px 14px}
   #service .sv-img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;margin:0 0 10px}
   #service .sv-card h3{margin:0 0 4px;font-size:16px;color:var(--navy);letter-spacing:.06em}
-  #service .sv-desc{margin:0 0 8px;font-size:14px;line-height:1.7;color:#3B4A45}
+  #service .sv-desc{margin:0 0 8px;font-size:14px;line-height:1.7;color:#4A5540}
   #service .sv-desc .nb,#service .sv-list .nb{display:inline-block}
   #service .sv-dt{font-size:12px;font-weight:800;color:var(--brown-text);letter-spacing:.04em;margin:0 0 4px}
-  #service .sv-list{margin:0 0 12px;padding:8px 0 0;list-style:none;border-top:1px solid rgba(31,58,52,.08)}
-  #service .sv-list li{position:relative;padding-left:18px;font-size:14px;line-height:1.7;color:#3B4A45;margin-bottom:2px}
+  #service .sv-list{margin:0 0 12px;padding:8px 0 0;list-style:none;border-top:1px solid rgba(52,61,45,.08)}
+  #service .sv-list li{position:relative;padding-left:18px;font-size:14px;line-height:1.7;color:#4A5540;margin-bottom:2px}
   #service .sv-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brown);font-weight:800}
   #service .sv-cta{display:flex;align-items:center;justify-content:center;padding:12px 10px;border-radius:14px;
-       text-decoration:none;font-size:14px;font-weight:800;letter-spacing:.04em;color:#fff;
-       background:linear-gradient(180deg,#3A6B5E,#2C564C);border:1px solid rgba(255,255,255,.52);
-       box-shadow:0 4px 0 rgba(10,20,18,.55), 0 8px 16px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.20)}
-  #service .sv-cta:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(10,20,18,.5), 0 3px 8px rgba(0,0,0,.18)}
+       text-decoration:none;font-size:14px;font-weight:800;letter-spacing:.04em;color:var(--navy);
+       background:linear-gradient(180deg,#CDB68A,var(--gold));border:1px solid rgba(255,255,255,.52);
+       box-shadow:0 4px 0 rgba(32,38,27,.55), 0 8px 16px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.34)}
+  #service .sv-cta:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(32,38,27,.5), 0 3px 8px rgba(0,0,0,.18)}
   #service .sv-cta:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
   </style>
   <section id="service">
@@ -692,16 +694,16 @@
   </script>
 
   <style>
-  #products .pd-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5F706A}
+  #products .pd-sub{margin:-4px 20px 10px;font-size:12px;line-height:1.7;color:#5C5A4A}
   #products .pd-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 16px 8px}
   @media (max-width:340px){#products .pd-grid{grid-template-columns:1fr}}
-  #products .pd-card{margin:0;background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;overflow:hidden}
+  #products .pd-card{margin:0;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;overflow:hidden}
   #products .pd-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff}
   #products .pd-card figcaption{padding:10px 12px 12px}
   #products .pd-card b{display:block;font-size:14px;color:var(--navy);letter-spacing:.04em}
-  #products .pd-en{display:block;font-size:11px;letter-spacing:.08em;color:#5F706A;margin:1px 0 4px}
-  #products .pd-card p{margin:0;font-size:12px;line-height:1.6;color:#5F706A}
-  #products .pd-credit{margin:0 20px 10px;font-size:11px;line-height:1.6;color:#5F706A}
+  #products .pd-en{display:block;font-size:11px;letter-spacing:.08em;color:#5C5A4A;margin:1px 0 4px}
+  #products .pd-card p{margin:0;font-size:12px;line-height:1.6;color:#5C5A4A}
+  #products .pd-credit{margin:0 20px 10px;font-size:11px;line-height:1.6;color:#5C5A4A}
   </style>
   <section id="products">
   <div class="sec-title">PRODUCT｜<em>原廠產品</em></div>
@@ -711,12 +713,12 @@
   </section>
 
   <style>
-  #compare .cp{margin:-3px 13px 7px;padding:3px;background:#fff;border:1px solid rgba(31,58,52,.10);border-radius:14px;overflow:hidden}
+  #compare .cp{margin:-3px 13px 7px;padding:3px;background:#fff;border:1px solid rgba(52,61,45,.10);border-radius:14px;overflow:hidden}
   #compare table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.6}
-  #compare th,#compare td{padding:9px 10px;text-align:left;vertical-align:top;border-top:1px solid rgba(31,58,52,.08)}
-  #compare thead th{border-top:0;background:rgba(31,58,52,.05);font-size:12px;letter-spacing:.04em;color:var(--navy)}
+  #compare th,#compare td{padding:9px 10px;text-align:left;vertical-align:top;border-top:1px solid rgba(52,61,45,.08)}
+  #compare thead th{border-top:0;background:rgba(52,61,45,.05);font-size:12px;letter-spacing:.04em;color:var(--navy)}
   #compare td:first-child,#compare th:first-child{width:26%;font-weight:800;color:var(--navy)}
-  #compare td:nth-child(2){color:#5F706A}
+  #compare td:nth-child(2){color:#5C5A4A}
   #compare td:nth-child(3){color:var(--navy);font-weight:700}
   </style>
   <section id="compare">
@@ -727,7 +729,7 @@
   <!-- ═══════════ 店家資訊 ═══════════ -->
   <h2 class="sec-title">VISIT｜<em>聯絡資訊</em></h2>
   <div class="info">
-    <div class="row"><div class="k">地址</div><div><a data-link="map" href="#">台北市中正區忠孝西路一段66號46樓（新光摩天大樓）</a><br><span class="note">環貫綠佳利 台北總公司</span></div></div>
+    <div class="row"><div class="k">地址</div><div><a data-link="map" href="#">台北市中正區忠孝西路一段66號46樓（新光摩天大樓）</a><br><span class="note">環貫綠佳利 台北總公司・捷運台北車站 Z4 出口</span></div></div>
     <div class="row"><div class="k">電話</div><div><a href="tel:+886917216627">0917-216-627</a></div></div>
     <div class="row"><div class="k">Email</div><div><a href="mailto:u3uboo@gmail.com">u3uboo@gmail.com</a></div></div>
     <div class="row"><div class="k">時間</div><div class="val">預約制｜LINE 隨時聯繫</div></div>
@@ -776,7 +778,7 @@ const LINKS = {
   fb  : 'https://www.facebook.com/NaturallyPlusTW/'
 };
 const SHARE_TITLE = '游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問（非侵入健康快篩）';
-const SHARE_TEXT  = '夫妻同心，陪你翻轉健康人生。環貫綠佳利 Naturally Plus 健康顧問｜游輝岳 × 高瑜均｜0917-216-627（夫妻共用）';
+const SHARE_TEXT  = '你的健康，不該只靠猜。環貫綠佳利 Naturally Plus 健康顧問｜游輝岳 × 高瑜均｜0917-216-627（夫妻共用）';
 
 document.querySelectorAll('[data-link]').forEach(el=>{
   const key = el.dataset.link;
@@ -800,7 +802,7 @@ const LIFF_ID = '2011946176-XIyDw2L1';   // 由 client.json 的 links.liff 自�
 /* 分享意圖一定要放在 hash：LINE 轉址頁只有 hash 存在時才會把 query 包進 liff.state，
    而帶 query 的 liff.line.me 在 iOS 上會被反覆包裝（實測疊到 3989 字元→SDK 初始化卡死）。
    query 只留版本號，用來破 GitHub Pages 的 10 分鐘快取。 */
-const SHARE_URL = 'https://liff.line.me/2011946176-XIyDw2L1?share=1&src=https://liferenew.cardtaiwan.com/flex-cards.json?v=2026-11-26-2130&v=2026-11-26-2130#share=1&src=https://liferenew.cardtaiwan.com/flex-cards.json?v=2026-11-26-2130';   // 只有要分享時才走這個網址（那時才會出現 LINE 授權同意畫面）
+const SHARE_URL = 'https://liff.line.me/2011946176-XIyDw2L1?share=1&src=https://liferenew.cardtaiwan.com/flex-cards.json?v=2026-12-01-1200&v=2026-12-01-1200#share=1&src=https://liferenew.cardtaiwan.com/flex-cards.json?v=2026-12-01-1200';   // 只有要分享時才走這個網址（那時才會出現 LINE 授權同意畫面）
 /* 乾淨網址（去掉 query 與 hash）。只給 liff.login 的 redirectUri 用：
    絕對不要把「含 liff.state 的網址」當 redirectUri —— LINE 會再把整個網址包一層
    liff.state，每登入一輪就再編碼一次（長度指數成長），最後 GitHub Pages 回
@@ -821,17 +823,17 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b351';
-const PAGE_VER = '2026-11-26-2130' // 每次改頁面就改這個，用來確認手機拿到的是最新版
+const BUILD = 'b354';
+const PAGE_VER = '2026-12-01-1200' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
-const INLINE_FLEX = {"type":"flex","altText":"游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問 電子名片","contents":{"type":"carousel","contents":[{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#17518F"},"footer":{"backgroundColor":"#F5F6F1"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"夫妻同心，陪你翻轉健康人生","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"1 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card1-33574d02.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"想找回健康・健檢見紅字","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"2 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card2-49776edd.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"非侵入快篩・個人化營養","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"3 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card3-d2a12c9b.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"13＋10 項評估・40 秒檢測","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"4 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card4-ebd3b03e.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"健康不是買產品，是調整生活","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"5 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card5-74949062.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"Life Renew 心煥營養團隊","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"6 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card6-73c28c27.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#F5F6F1"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"xxs","weight":"regular","color":"#D8E5F6","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#17518F","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"7 / 7","size":"xxs","weight":"regular","color":"#5C7391","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-w2.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-w1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#FFFFFF","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#3C6DA1","endColor":"#123F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#537EAC","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130&v=2026-11-26-2130#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-11-26-2130"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card7-f7ecf5ec.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}}]}};
-const HERO_43 = ["https://liferenew.cardtaiwan.com/img/card1-33574d02.jpg", "https://liferenew.cardtaiwan.com/img/card2-49776edd.jpg", "https://liferenew.cardtaiwan.com/img/card3-d2a12c9b.jpg", "https://liferenew.cardtaiwan.com/img/card4-ebd3b03e.jpg", "https://liferenew.cardtaiwan.com/img/card5-74949062.jpg", "https://liferenew.cardtaiwan.com/img/card6-73c28c27.jpg", "https://liferenew.cardtaiwan.com/img/card7-f7ecf5ec.jpg"];
+const INLINE_FLEX = {"type":"flex","altText":"游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問 電子名片","contents":{"type":"carousel","contents":[{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#343D2D"},"footer":{"backgroundColor":"#EDE8DA"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"你的健康，不該只靠猜。","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"1 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card1-c7757246.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"想找回健康・健檢見紅字","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"2 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card2-9c4b9f99.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"非侵入快篩・個人化營養","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"3 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card3-27a83712.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"23＋年・15萬+ 客戶・135+ 國","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"4 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card4-cab00c96.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"健康不是買產品，是調整生活","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"5 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card5-0c762fb9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"Life Renew 心煥營養團隊","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"6 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card6-04dec976.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}},{"type":"bubble","size":"mega","styles":{"body":{"backgroundColor":"#EDE8DA"},"footer":{"backgroundColor":"#FFFFFF"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"xxs","weight":"regular","color":"#C9C7B9","wrap":false,"margin":"none","align":"center","gravity":"center"}],"spacing":"none","paddingAll":"0px","backgroundColor":"#343D2D","height":"26px","justifyContent":"center"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"7 / 7","size":"xxs","weight":"regular","color":"#5C5A4A","wrap":false,"margin":"none","align":"center"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-line-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"LINE 諮詢","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"LINE 諮詢","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40913atsqa"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-web-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"健康快篩","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"健康快篩","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=service&u=https%3A%2F%2Fliferenew.cardtaiwan.com%2F%3Fgo%3Dservice%23service"}},{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-tel-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"打電話","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"打電話","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=tel&u=tel%3A%2B886917216627"}}],"spacing":"sm"},{"type":"box","layout":"horizontal","contents":[{"type":"box","layout":"vertical","contents":[{"type":"image","url":"https://liferenew.cardtaiwan.com/img/icon-share-d1.png","size":"20px","aspectRatio":"1:1","aspectMode":"cover","flex":0},{"type":"text","text":"分享名片","size":"xxs","weight":"bold","color":"#343D2D","wrap":true,"align":"center"}],"spacing":"xs","paddingAll":"10px","background":{"type":"linearGradient","angle":"90deg","startColor":"#C8B186","endColor":"#B99F70"},"cornerRadius":"100px","flex":1,"borderWidth":"1px","borderColor":"#D1BD99","action":{"type":"uri","label":"分享名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200&v=2026-12-01-1200#share=1&c=liferenew&src=https%3A%2F%2Fliferenew.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-01-1200"}}],"spacing":"none","margin":"sm"}],"spacing":"sm","paddingAll":"10px"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card7-2625a6a0.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover","action":{"type":"uri","label":"開啟名片","uri":"https://liff.line.me/2011946176-OWaDN0zD?t=1&c=liferenew&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-XIyDw2L1"}}}]}};
+const HERO_43 = ["https://liferenew.cardtaiwan.com/img/card1-c7757246.jpg", "https://liferenew.cardtaiwan.com/img/card2-9c4b9f99.jpg", "https://liferenew.cardtaiwan.com/img/card3-27a83712.jpg", "https://liferenew.cardtaiwan.com/img/card4-cab00c96.jpg", "https://liferenew.cardtaiwan.com/img/card5-0c762fb9.jpg", "https://liferenew.cardtaiwan.com/img/card6-04dec976.jpg", "https://liferenew.cardtaiwan.com/img/card7-2625a6a0.jpg"];
 /* ═══════ FLEX_PAYLOAD_END ═══════ */
 
 /* ═══════ F_CANDIDATE_START（由 build_flex.py 自動寫入，勿手改）═══════ */
-const INLINE_F1 = {"type":"flex","altText":"F1 無圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"游輝岳 × 高瑜均","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問\n· 夫妻同心，陪你翻轉健康人生\n· 用數據看見改變","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 長期外食、作息不正常，想找回身體狀態\n· 健檢報告出現紅字，不知道從哪一項開始改\n· 已經吃很多保健食品，卻不知道有沒有效\n· 想幫長輩安排健康管理，卻沒時間研究\n· 想投入健康事業，但不想囤貨、不想推銷\n· 想用數據看見自己的改變，而不是憑感覺","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 非侵入健康快篩：40 秒檢測，13 項特性＋10 項器官評分。\n· 個人化營養方案：依檢測數據與生活型態量身規劃。\n· 含氫水與植化素：活美水素水、識霸明力多等原廠產品。\n· 夫妻一對一陪伴：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇我們？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇我們？\n· 13＋10 項身體特性與器官評分\n· 40 秒完成非侵入檢測\n· 全台到府／定點檢測服務","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從預約到陪伴，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從預約到陪伴，五步說清楚\n· 預約檢測：加 LINE 約時間，到府或就近定點。\n· 非侵入快篩：40 秒完成，13 項特性＋10 項器官評分。\n· 數據解讀：白話說明報告，找出可能成因。\n· 個人化方案：依生活型態調整飲食與營養補充。\n· 陪伴追蹤：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"服務項目","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 服務項目\n· 到府健康快篩：不必出門，到府或約定點檢測。\n· 企業與團體講座：健康促進講座、員工健康檢測。\n· 營養品精準篩選：汰換不適合的，只留下需要的。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 讓我們陪你走下一步\n· 電話 0917-216-627（夫妻共用）\n· 官方 LINE @913atsqa\n· 台北總公司 中正區忠孝西路一段66號46樓\n· 全台 6 個服務中心","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"}}]}};
-const INLINE_F2 = {"type":"flex","altText":"F2 有圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"游輝岳 × 高瑜均","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問\n· 夫妻同心，陪你翻轉健康人生\n· 用數據看見改變","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card1-33574d02.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 長期外食、作息不正常，想找回身體狀態\n· 健檢報告出現紅字，不知道從哪一項開始改\n· 已經吃很多保健食品，卻不知道有沒有效\n· 想幫長輩安排健康管理，卻沒時間研究\n· 想投入健康事業，但不想囤貨、不想推銷\n· 想用數據看見自己的改變，而不是憑感覺","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card2-49776edd.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 非侵入健康快篩：40 秒檢測，13 項特性＋10 項器官評分。\n· 個人化營養方案：依檢測數據與生活型態量身規劃。\n· 含氫水與植化素：活美水素水、識霸明力多等原廠產品。\n· 夫妻一對一陪伴：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card3-d2a12c9b.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇我們？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇我們？\n· 13＋10 項身體特性與器官評分\n· 40 秒完成非侵入檢測\n· 全台到府／定點檢測服務","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card4-ebd3b03e.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從預約到陪伴，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從預約到陪伴，五步說清楚\n· 預約檢測：加 LINE 約時間，到府或就近定點。\n· 非侵入快篩：40 秒完成，13 項特性＋10 項器官評分。\n· 數據解讀：白話說明報告，找出可能成因。\n· 個人化方案：依生活型態調整飲食與營養補充。\n· 陪伴追蹤：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card5-74949062.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"服務項目","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 服務項目\n· 到府健康快篩：不必出門，到府或約定點檢測。\n· 企業與團體講座：健康促進講座、員工健康檢測。\n· 營養品精準篩選：汰換不適合的，只留下需要的。","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card6-73c28c27.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#17518F"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 讓我們陪你走下一步\n· 電話 0917-216-627（夫妻共用）\n· 官方 LINE @913atsqa\n· 台北總公司 中正區忠孝西路一段66號46樓\n· 全台 6 個服務中心","size":"xs","weight":"regular","color":"#D8E5F6","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#FFFFFF","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#6BAE3F","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#17518F"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card7-f7ecf5ec.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}}]}};
+const INLINE_F1 = {"type":"flex","altText":"F1 無圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"游輝岳 × 高瑜均","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問\n· 你的健康，不該只靠猜。\n· 讓每一份關心，都有科學依據。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 長期外食、作息不正常，想找回身體狀態\n· 健檢報告出現紅字，不知道從哪一項開始改\n· 已經吃很多保健食品，卻不知道有沒有效\n· 想幫長輩安排健康管理，卻沒時間研究\n· 想投入健康事業，但不想囤貨、不想推銷\n· 想用數據看見自己的改變，而不是憑感覺","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 非侵入健康快篩：40 秒檢測，13 項特性＋10 項器官評分。\n· 個人化營養方案：依檢測數據與生活型態量身規劃。\n· 含氫水與植化素：活美水素水、識霸明力多等原廠產品。\n· 夫妻一對一陪伴：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇我們？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇我們？\n· 23＋年 家族傳承三代\n· 15萬+ 客戶數\n· 135+ 商品流通國家","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從預約到陪伴，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從預約到陪伴，五步說清楚\n· 預約檢測：加 LINE 約時間，到府或就近定點。\n· 非侵入快篩：40 秒完成，13 項特性＋10 項器官評分。\n· 數據解讀：白話說明報告，找出可能成因。\n· 個人化方案：依生活型態調整飲食與營養補充。\n· 陪伴追蹤：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"服務項目","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 服務項目\n· 到府健康快篩：不必出門，到府或約定點檢測。\n· 企業與團體講座：健康促進講座、員工健康檢測。\n· 營養品精準篩選：汰換不適合的，只留下需要的。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 讓我們陪你走下一步\n· 電話 0917-216-627（夫妻共用）\n· 官方 LINE @913atsqa\n· 台北總公司 中正區忠孝西路一段66號46樓\n· 全台 6 個服務中心","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"}}]}};
+const INLINE_F2 = {"type":"flex","altText":"F2 有圖版","contents":{"type":"carousel","contents":[{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"游輝岳 × 高瑜均","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 游輝岳 × 高瑜均｜環貫綠佳利 Naturally Plus 健康顧問\n· 你的健康，不該只靠猜。\n· 讓每一份關心，都有科學依據。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card1-c7757246.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們專為誰服務","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們專為誰服務\n· 長期外食、作息不正常，想找回身體狀態\n· 健檢報告出現紅字，不知道從哪一項開始改\n· 已經吃很多保健食品，卻不知道有沒有效\n· 想幫長輩安排健康管理，卻沒時間研究\n· 想投入健康事業，但不想囤貨、不想推銷\n· 想用數據看見自己的改變，而不是憑感覺","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card2-9c4b9f99.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"我們能為你做什麼","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 我們能為你做什麼\n· 非侵入健康快篩：40 秒檢測，13 項特性＋10 項器官評分。\n· 個人化營養方案：依檢測數據與生活型態量身規劃。\n· 含氫水與植化素：活美水素水、識霸明力多等原廠產品。\n· 夫妻一對一陪伴：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card3-27a83712.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"為什麼選擇我們？","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 為什麼選擇我們？\n· 23＋年 家族傳承三代\n· 15萬+ 客戶數\n· 135+ 商品流通國家","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card4-cab00c96.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"從預約到陪伴，五步說清楚","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 從預約到陪伴，五步說清楚\n· 預約檢測：加 LINE 約時間，到府或就近定點。\n· 非侵入快篩：40 秒完成，13 項特性＋10 項器官評分。\n· 數據解讀：白話說明報告，找出可能成因。\n· 個人化方案：依生活型態調整飲食與營養補充。\n· 陪伴追蹤：定期回測，用數據看見改變。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card5-0c762fb9.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"服務項目","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 服務項目\n· 到府健康快篩：不必出門，到府或約定點檢測。\n· 企業與團體講座：健康促進講座、員工健康檢測。\n· 營養品精準篩選：汰換不適合的，只留下需要的。","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card6-04dec976.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}},{"type":"bubble","styles":{"body":{"backgroundColor":"#343D2D"}},"body":{"type":"box","layout":"vertical","contents":[{"type":"text","text":"讓我們陪你走下一步","size":"sm","weight":"bold","color":"#FFFFFF","wrap":true,"margin":"none"},{"type":"text","text":"· 讓我們陪你走下一步\n· 電話 0917-216-627（夫妻共用）\n· 官方 LINE @913atsqa\n· 台北總公司 中正區忠孝西路一段66號46樓\n· 全台 6 個服務中心","size":"xs","weight":"regular","color":"#C9C7B9","wrap":true,"margin":"xs"}],"spacing":"none"},"footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"text","text":"LINE 諮詢","size":"xs","weight":"bold","color":"#343D2D","wrap":false,"align":"center"}],"spacing":"md","paddingAll":"12px","backgroundColor":"#C1A675","cornerRadius":"100px","action":{"type":"uri","label":"LINE 諮詢","uri":"https://line.me/R/ti/p/@913atsqa"}}],"spacing":"none","paddingAll":"12px","backgroundColor":"#343D2D"},"hero":{"type":"image","url":"https://liferenew.cardtaiwan.com/img/card7-2625a6a0.jpg","size":"full","aspectRatio":"3:4","aspectMode":"cover"}}]}};
 /* ═══════ F_CANDIDATE_END ═══════ */
 
 /* ── 診斷面板：?debug=1 強制顯示；沒加參數時只在出錯時顯示 ── */
@@ -1401,7 +1403,7 @@ async function shareCard(){
         const shareBtn = { type:'button', style:'secondary', action:{ type:'uri', label:'分享給好友', uri:'https://liff.line.me/2011946176-XIyDw2L1?share=1' } };
         const bodyOf = (t, extra) => ({ type:'box', layout:'vertical', contents:
           [ { type:'text', text:t, color:'#B4462F', weight:'bold' },
-            { type:'text', text:'看到這張＝這一版可用', size:'sm', color:'#214C79', wrap:true } ].concat(extra || []) });
+            { type:'text', text:'看到這張＝這一版可用', size:'sm', color:'#4A5540', wrap:true } ].concat(extra || []) });
 
         // A：三顆導航按鈕（基本樣式、橫向）＋分享鈕放 body
         const deckA = P.map((b,i) => ({ type:'bubble', hero: JSON.parse(JSON.stringify(b.hero)),
@@ -1422,9 +1424,9 @@ async function shareCard(){
         const P = JSON.parse(JSON.stringify(flexPayload)).contents.contents;
         const cp = o => JSON.parse(JSON.stringify(o));
         const hbox = kids => ({ type:'box', layout:'horizontal', spacing:'sm', contents:kids });
-        const b3 = () => [ { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
-                           { type:'button', style:'primary', color:'#6BAE3F', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
-                           { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ];
+        const b3 = () => [ { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
+                           { type:'button', style:'primary', color:'#C1A675', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
+                           { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ];
         const shareBtn = { type:'button', style:'secondary', action:{ type:'uri', label:'分享給好友', uri:'https://liff.line.me/2011946176-XIyDw2L1?share=1' } };
         const oneBtn = { type:'box', layout:'vertical', contents:[ { type:'button', style:'primary', action:{ type:'uri', label:'官方網站', uri: LINKS.site } } ] };
         const bigFooter = { type:'box', layout:'vertical', spacing:'sm', paddingAll:'12px', contents:[ hbox(b3()), shareBtn ] };
@@ -1477,8 +1479,8 @@ async function shareCard(){
         const cp = o => JSON.parse(JSON.stringify(o));
         const IMG_URL = P[0].hero.url;
         const mkBtn = (label, uri, color) => ({ type:'button', style:'primary', color, action:{ type:'uri', label, uri } });
-        const three = () => [ mkBtn('官方網站', LINKS.site, '#0A2C52'), mkBtn('LINE 諮詢', LINKS.line, '#6BAE3F'), mkBtn('導航門市', LINKS.map, '#0A2C52') ];
-        const two    = () => [ mkBtn('官方網站', LINKS.site, '#0A2C52'), mkBtn('LINE 諮詢', LINKS.line, '#6BAE3F') ];
+        const three = () => [ mkBtn('官方網站', LINKS.site, '#343D2D'), mkBtn('LINE 諮詢', LINKS.line, '#C1A675'), mkBtn('導航門市', LINKS.map, '#343D2D') ];
+        const two    = () => [ mkBtn('官方網站', LINKS.site, '#343D2D'), mkBtn('LINE 諮詢', LINKS.line, '#C1A675') ];
         const hbox = kids => ({ type:'box', layout:'horizontal', spacing:'sm', contents:kids });
         const mk = (t, which, size) => {
           const b = {}; if(size) b.size = size;
@@ -1501,13 +1503,13 @@ async function shareCard(){
         const cp = o => JSON.parse(JSON.stringify(o));
         const HERO = cp(P[0].hero);
         const L = 'https://liff.line.me/2011946176-XIyDw2L1';
-        const b3 = () => [ { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
-                           { type:'button', style:'primary', color:'#6BAE3F', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
-                           { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ];
+        const b3 = () => [ { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
+                           { type:'button', style:'primary', color:'#C1A675', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
+                           { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ];
         const shareBtn = () => ({ type:'button', style:'secondary', action:{ type:'uri', label:'分享給好友', uri: L + '?share=1' }});
         const hbox = kids => ({ type:'box', layout:'horizontal', spacing:'sm', contents:kids });
         const txts = t => [ { type:'text', text:t, color:'#B4462F', weight:'bold' },
-                            { type:'text', text:'看到這張＝這個組合可用', size:'sm', color:'#214C79', wrap:true } ];
+                            { type:'text', text:'看到這張＝這個組合可用', size:'sm', color:'#4A5540', wrap:true } ];
         const bubble = (t, bodyExtra, footerKids, withHero) => {
           const b = {};
           if(withHero) b.hero = cp(HERO);
@@ -1532,12 +1534,12 @@ async function shareCard(){
         const goodFooter = P[0].footer;
         const bodySimple = (t, sub) => ({ type:'box', layout:'vertical', contents:[
           { type:'text', text:t, color:'#B4462F', weight:'bold' },
-          { type:'text', text:sub, size:'sm', color:'#214C79', wrap:true } ]});
+          { type:'text', text:sub, size:'sm', color:'#4A5540', wrap:true } ]});
         const bodyWithSep = (t, sub) => ({ type:'box', layout:'vertical', contents:[
           { type:'text', text:t, color:'#B4462F', weight:'bold' },
-          { type:'text', text:sub, size:'sm', color:'#214C79', wrap:true },
-          { type:'separator', margin:'md', color:'#E6EDF6' },
-          { type:'text', text:'樣式文字（xl 粗體）', size:'xl', color:'#0A2C52', weight:'bold', align:'start', margin:'md' } ]});
+          { type:'text', text:sub, size:'sm', color:'#4A5540', wrap:true },
+          { type:'separator', margin:'md', color:'#E8E3D6' },
+          { type:'text', text:'樣式文字（xl 粗體）', size:'xl', color:'#343D2D', weight:'bold', align:'start', margin:'md' } ]});
         const mkCard = (t, body) => ({ type:'flex', altText:t,
           contents:{ type:'bubble', hero: cp(P[0].hero), body, footer: cp(goodFooter) } });
         const mkCar = (code, bodyFn) => ({ type:'flex', altText:code, contents:{ type:'carousel',
@@ -1605,7 +1607,7 @@ async function shareCard(){
         label = 'U1 單張移除size／U2 單張size:mega／U3 七張移除size／U4 size:kilo／U5 三張移除size';
       }else if(/s=1/.test(q)){
         // 以「已知可用」的極簡卡為底，一次加一個功能，找出你手機不吃哪一項
-        const IMG1 = 'https://liferenew.cardtaiwan.com/img/card1-33574d02.jpg';
+        const IMG1 = 'https://liferenew.cardtaiwan.com/img/card1-c7757246.jpg';
         const L = 'https://liff.line.me/2011946176-XIyDw2L1';
         const baseBubble = () => ({ type:'bubble',
           body:{ type:'box', layout:'vertical', contents:[
@@ -1624,18 +1626,18 @@ async function shareCard(){
         const s3 = mkM('S3 footer 橫向 3 顆彩色按鈕＋分享鈕', b => {
           b.footer = { type:'box', layout:'vertical', spacing:'sm', paddingAll:'12px', contents:[
             { type:'box', layout:'horizontal', spacing:'sm', contents:[
-              { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
-              { type:'button', style:'primary', color:'#6BAE3F', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
-              { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ]},
+              { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
+              { type:'button', style:'primary', color:'#C1A675', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
+              { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ]},
             { type:'button', style:'secondary', action:{ type:'uri', label:'分享給好友', uri: L + '?share=1' } } ]};
         });
         const s4 = mkM('S4 body 加分隔線＋大號樣式文字', b => {
           b.body.contents.splice(1, 0,
-            { type:'separator', margin:'md', color:'#E6EDF6' },
-            { type:'text', text:'樣式文字', size:'xl', color:'#0A2C52', weight:'bold', align:'start', margin:'md' });
+            { type:'separator', margin:'md', color:'#E8E3D6' },
+            { type:'text', text:'樣式文字', size:'xl', color:'#343D2D', weight:'bold', align:'start', margin:'md' });
         });
         const prod1 = JSON.parse(JSON.stringify(flexPayload)).contents.contents[0];
-        prod1.body.contents[0] = { type:'text', text:'S5 完整正式版卡片', color:'#0A2C52', weight:'bold' };
+        prod1.body.contents[0] = { type:'text', text:'S5 完整正式版卡片', color:'#343D2D', weight:'bold' };
         const s5 = { type:'flex', altText:'S5 完整正式版', contents: prod1 };
         msg = [s1, s2, s3, s4, s5];
         label = 'S1 加圖片／S2 圖片+點擊／S3 橫向彩色按鈕／S4 分隔線樣式／S5 完整版';
@@ -1685,9 +1687,9 @@ async function shareCard(){
         const src7 = JSON.parse(JSON.stringify(flexPayload)).contents.contents;
         const goodFooter = { type:'box', layout:'vertical', spacing:'sm', paddingAll:'12px', contents:[
           { type:'box', layout:'horizontal', spacing:'sm', contents:[
-            { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
-            { type:'button', style:'primary', color:'#6BAE3F', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
-            { type:'button', style:'primary', color:'#0A2C52', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ]},
+            { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'官方網站', uri: LINKS.site } },
+            { type:'button', style:'primary', color:'#C1A675', action:{ type:'uri', label:'LINE 諮詢', uri: LINKS.line } },
+            { type:'button', style:'primary', color:'#343D2D', action:{ type:'uri', label:'導航門市', uri: LINKS.map } } ]},
           { type:'button', style:'secondary', action:{ type:'uri', label:'分享給好友',
             uri: 'https://liff.line.me/2011946176-XIyDw2L1?share=1' } } ]};
         const fixed = src7.map(b => { const c = JSON.parse(JSON.stringify(b)); c.footer = JSON.parse(JSON.stringify(goodFooter)); return c; });
@@ -1713,16 +1715,16 @@ async function shareCard(){
         // Z1：Y2 寫法（只有 color），但用三個真實網址
         const z1 = { type:'bubble', body: lbl('Z1：橫向＋顏色，用真實三網址'),
           footer: vbox([ hbox([
-            urlBtn('primary','#0A2C52', LINKS.site, '官方網站'),
-            urlBtn('primary','#6BAE3F', LINKS.line, 'LINE 諮詢'),
-            urlBtn('primary','#0A2C52', LINKS.map,  '導航門市') ]) ]) };
+            urlBtn('primary','#343D2D', LINKS.site, '官方網站'),
+            urlBtn('primary','#C1A675', LINKS.line, 'LINE 諮詢'),
+            urlBtn('primary','#343D2D', LINKS.map,  '導航門市') ]) ]) };
 
         // Z2：Y2 寫法＋同一 footer 再接一顆分享鈕
         const z2 = { type:'bubble', body: lbl('Z2：橫向＋顏色＋同 footer 再接分享鈕'),
           footer: vbox([ hbox([
-            urlBtn('primary','#0A2C52', LINKS.site, '官方網站'),
-            urlBtn('primary','#6BAE3F', LINKS.line, 'LINE 諮詢'),
-            urlBtn('primary','#0A2C52', LINKS.map,  '導航門市') ]), shareBtn ]) };
+            urlBtn('primary','#343D2D', LINKS.site, '官方網站'),
+            urlBtn('primary','#C1A675', LINKS.line, 'LINE 諮詢'),
+            urlBtn('primary','#343D2D', LINKS.map,  '導航門市') ]), shareBtn ]) };
 
         // Z3：原始失敗版 footer（對照）
         const z3 = { type:'bubble', body: lbl('Z3：原始失敗版（對照）'),
@@ -1756,9 +1758,9 @@ async function shareCard(){
         const y1 = { type:'bubble', body: lbl('Y1：橫向 3 顆 plain（對照）'),
                      footer: vbox([ hbox([plain(),plain(),plain()]) ]) };
         const y2 = { type:'bubble', body: lbl('Y2：橫向 3 顆「只有 color」'),
-                     footer: vbox([ hbox([ mk('primary',{color:'#0A2C52'}), mk('primary',{color:'#6BAE3F'}), mk('primary',{color:'#0A2C52'}) ]) ]) };
+                     footer: vbox([ hbox([ mk('primary',{color:'#343D2D'}), mk('primary',{color:'#C1A675'}), mk('primary',{color:'#343D2D'}) ]) ]) };
         const y3 = { type:'bubble', body: lbl('Y3：橫向 3 顆「color＋height」'),
-                     footer: vbox([ hbox([ mk('primary',{color:'#0A2C52',height:'sm'}), mk('primary',{color:'#6BAE3F',height:'sm'}), mk('primary',{color:'#0A2C52',height:'sm'}) ]) ]) };
+                     footer: vbox([ hbox([ mk('primary',{color:'#343D2D',height:'sm'}), mk('primary',{color:'#C1A675',height:'sm'}), mk('primary',{color:'#343D2D',height:'sm'}) ]) ]) };
         const y4 = { type:'bubble',
                      body: { type:'box', layout:'vertical', contents:[
                        { type:'text', text:'Y4：橫向 3 顆 plain＋body 內分享鈕', weight:'bold' },
@@ -1783,7 +1785,7 @@ async function shareCard(){
         const w1 = { type:'bubble', body: lbl('W1：3 顆按鈕垂直（基本樣式）'),
                      footer: vbox([ plain('官網'), plain('LINE'), plain('導航') ]) };
         const w2 = { type:'bubble', body: lbl('W2：3 顆按鈕垂直（我們的屬性）'),
-                     footer: vbox([ fancy('官網','#0A2C52'), fancy('LINE','#6BAE3F'), shareBtn ]) };
+                     footer: vbox([ fancy('官網','#343D2D'), fancy('LINE','#C1A675'), shareBtn ]) };
         const w3 = { type:'bubble', body: lbl('W3：橫向 box 內 3 顆按鈕'),
                      footer: vbox([ { type:'box', layout:'horizontal', spacing:'sm',
                                       contents:[ plain('官網'), plain('LINE'), plain('導航') ] } ]) };
@@ -2343,5 +2345,82 @@ bindRail();
 })();
 </script>
 <!--VIEW_TRACK_END-->
+<!-- THEME_V3_START -->
+<style id="theme-v3">
+/* ═══ THEME_V3 深色底（客戶配色參考 2026-12-01）— theme_sweep_v3.py 產生，手改會在下次重建被蓋掉 ═══
+   深色底 #343D2D 上：白 11.34／#C9C7B9 6.67／#C1A675 4.85／#D9C9A6 ≥5.8
+   米白卡 #EDE8DA 上：#343D2D 9.27／#4A5540 6.4／#5C5A4A 5.6／#7A5E28 4.96（金色不上淺底當字）
+   鼠尾草綠 #D9DFD0 上：#343D2D 8.33／#6B5222 5.46（#7A5E28 只有 4.48，.box 內改深一階）
+   金按鈕 #C1A675～#CDB68A 上：#343D2D 4.85～5.8（白字只有 2.34，不用） */
+  :root{--bg:#343D2D;--bg-2:#20261B;--card:#EDE8DA;--sage:#D9DFD0;
+        --on-dark:#FFFFFF;--on-dark-2:#C9C7B9;--gold-hi:#D9C9A6;--btn:#C1A675;--btn-ink:#343D2D}
+  html,body{background:var(--bg)}
+  body{color:var(--on-dark)}
+
+  /* hero：深底白字（底圖遮罩在 .hero 本體規則裡換成深橄欖） */
+  .hero{background-color:var(--bg);color:var(--on-dark)}
+  .hero::after{background:radial-gradient(120% 85% at 82% -12%,rgba(193,166,117,.16),transparent 62%)}
+  .logo{color:var(--on-dark)}
+  .logo small{color:var(--gold-hi)}
+  .portrait{border-color:rgba(237,232,218,.92);background:#4A5540;box-shadow:0 10px 26px rgba(0,0,0,.36)}
+  .portrait-ph{border-color:rgba(237,232,218,.4);color:var(--on-dark-2);background:rgba(237,232,218,.06)}
+  .name{color:var(--on-dark)}
+  .name span{color:var(--on-dark-2)}
+  .role{color:var(--on-dark-2)}
+  .svcline{color:var(--gold-hi)}
+  .slogan{color:var(--on-dark)}
+  .slogan i{color:var(--btn)}
+  .tag,.trust span{color:var(--card);background:rgba(237,232,218,.08);border-color:rgba(237,232,218,.28)}
+
+  /* 按鈕：金底深橄欖字（hero、聯絡卡、底部常駐列、分享鈕） */
+  .btn,.btn.primary,.btn.line,.btn.tel{background:linear-gradient(180deg,#CDB68A,#C1A675);color:var(--btn-ink);
+       border-color:rgba(255,255,255,.45);
+       box-shadow:0 4px 0 rgba(32,38,27,.62), 0 8px 16px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.38)}
+  .btn:active,.btn.is-pressed{box-shadow:0 1px 0 rgba(32,38,27,.55), 0 3px 8px rgba(0,0,0,.2), inset 0 1px 0 rgba(255,255,255,.3)}
+  .btn:focus-visible,.topbar button:focus-visible,.rail-arrow:focus-visible,#service .sv-cta:focus-visible{outline-color:var(--gold-hi)}
+  .share button,#shareScreen button,#shareScreen .ss-openline{background:linear-gradient(180deg,#CDB68A,#C1A675);color:var(--btn-ink);
+       box-shadow:0 5px 0 var(--bg-2), 0 10px 18px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.38)}
+
+  /* 頁面直接壓在深底上的字 */
+  .sec-title{color:var(--on-dark-2)}
+  .sec-title em{color:var(--btn)}
+  .rail-hint{background:var(--bg);color:var(--on-dark)}
+  .rail-hint .arr{color:var(--btn)}
+  .count{color:var(--on-dark-2)}
+  .count b{color:var(--on-dark)}
+  .count.is-dots i{background-color:rgba(237,232,218,.3)}
+  .count.is-dots i.on{background-color:var(--btn)}
+  .tip,footer{color:var(--on-dark-2)}
+  footer a{color:var(--on-dark-2);text-decoration-color:var(--btn)}
+  .rail-arrow{background:rgba(237,232,218,.94);border-color:rgba(193,166,117,.75);color:var(--btn-ink)}
+  .rail-arrow:hover:not(:disabled){background:var(--card);color:var(--btn-ink)}
+  .rail-arrow:disabled{border-color:rgba(193,166,117,.4)}
+
+  /* 置頂分享列／底部常駐列 */
+  .topbar{background:linear-gradient(180deg,var(--bg) 70%,rgba(52,61,45,.85) 100%)}
+  .topbar button{background:var(--card);color:var(--btn-ink);border-color:rgba(237,232,218,.4)}
+  .dock{background:linear-gradient(180deg,rgba(52,61,45,.82) 0%,rgba(52,61,45,.97) 40%);border-top-color:rgba(237,232,218,.14)}
+
+  /* 卡片區塊＝米白；次要區塊＝鼠尾草綠 */
+  .card,.about,.info,.mcard{background:var(--card);border-color:rgba(255,255,255,.06)}
+  .card{box-shadow:0 6px 22px rgba(0,0,0,.28)}
+  .card.is-center{box-shadow:0 12px 32px rgba(0,0,0,.4)}
+  .info{box-shadow:0 6px 22px rgba(0,0,0,.24)}
+  .info.flat{background:none}
+  .grid6 div,.svc .ico,.box{background:var(--sage)}
+  .box{--brown:#6B5222;--brown-text:#6B5222}
+  .box .bt{color:var(--brown-text)}
+  .stats div,#ach .ax-num>div{border:1px solid rgba(201,199,185,.2)}
+  #case .cs-sub,#ach .ax-sub,#products .pd-sub,#products .pd-credit{color:var(--on-dark-2)}
+  #case figure,#ach .ax-time,#ach .ax-ph figure,#service .sv-card,#products .pd-card,#compare .cp{
+       background:var(--card);border-color:rgba(255,255,255,.08)}
+
+  /* 分享模式畫面（整頁深底） */
+  #shareScreen .ss-logo{color:var(--on-dark)}
+  #shareScreen .ss-logo small{color:var(--gold-hi)}
+  #shareScreen .ss-tip,#shareScreen .ss-loading{color:var(--on-dark-2)}
+  #shareScreen .ss-bar{background:linear-gradient(180deg,rgba(52,61,45,.7) 0%,rgba(52,61,45,.97) 45%);border-top-color:rgba(237,232,218,.14)}
+</style>
+<!-- THEME_V3_END -->
 </body>
 </html>
