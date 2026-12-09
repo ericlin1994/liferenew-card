@@ -251,7 +251,7 @@
             "backgroundColor": "#EDE8DA"
           },
           "footer": {
-            "backgroundColor": "#FFFFFF"
+            "backgroundColor": "#EDE8DA"
           }
         },
         "body": {
@@ -471,7 +471,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card2-f74cc901.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card2-7751d092.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -490,7 +490,7 @@
             "backgroundColor": "#EDE8DA"
           },
           "footer": {
-            "backgroundColor": "#FFFFFF"
+            "backgroundColor": "#EDE8DA"
           }
         },
         "body": {
@@ -710,7 +710,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card3-27a83712.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card3-3350268f.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -729,7 +729,7 @@
             "backgroundColor": "#EDE8DA"
           },
           "footer": {
-            "backgroundColor": "#FFFFFF"
+            "backgroundColor": "#EDE8DA"
           }
         },
         "body": {
@@ -738,7 +738,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "23＋年・15萬+ 客戶・135+ 國",
+              "text": "家族服務，遍及全球",
               "size": "xxs",
               "weight": "regular",
               "color": "#C9C7B9",
@@ -1446,7 +1446,7 @@
             "backgroundColor": "#EDE8DA"
           },
           "footer": {
-            "backgroundColor": "#FFFFFF"
+            "backgroundColor": "#EDE8DA"
           }
         },
         "body": {
@@ -1455,7 +1455,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "讓我們陪你走下一步",
+              "text": "立即預約諮詢",
               "size": "xxs",
               "weight": "regular",
               "color": "#C9C7B9",
@@ -1666,7 +1666,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://liferenew.cardtaiwan.com/img/card7-2625a6a0.jpg",
+          "url": "https://liferenew.cardtaiwan.com/img/card7-ef73db13.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
